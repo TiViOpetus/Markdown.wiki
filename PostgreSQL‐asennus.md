@@ -16,3 +16,24 @@ Stack Builder Installation Directory: C:\Program Files\PostgreSQL\17
 Installation Log: C:\Users\MikaVainio\AppData\Local\Temp\install-postgresql.log
 
 ```
+# Tietokannan luominen
+PGAdmin 4.8 versiossa on ongelmia tietokannan luomisessa. Jos luonti ei onnistu graafisessa käyttöliittymässä, tietokannan voi luoda Query Editor -ikkunassa seuraavalla komennolla:
+
+```sql
+-- Database: testaus
+
+-- DROP DATABASE IF EXISTS testaus;
+
+CREATE DATABASE testaus
+    WITH
+    OWNER = postgres
+	TEMPLATE = template0
+    ENCODING = 'WIN1252'
+    LC_COLLATE = 'Finnish_Finland.1252'
+    LC_CTYPE = 'Finnish_Finland.1252'
+    LOCALE_PROVIDER = 'libc'
+    TABLESPACE = pg_default
+    CONNECTION LIMIT = -1
+    IS_TEMPLATE = False;
+```
+> :bulb: Jos Query Editor painike ei aktivoidu, valitse tietokannaksi `postgres`, jolloin painike aktivoituu ja kopioi edellinen skripti editorin ikkunaan ja paina suorita-painiketta (kolmio).
