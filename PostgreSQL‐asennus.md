@@ -7,6 +7,7 @@ Server Installation Directory: C:\Program Files\PostgreSQL\17
 Data Directory: C:\Program Files\PostgreSQL\17\data
 Database Port: 5433
 Database Superuser: postgres
+Superuser Password: Q2werty
 Operating System Account: NT AUTHORITY\NetworkService
 Database Service: postgresql-x64-17
 Command Line Tools Installation Directory: C:\Program Files\PostgreSQL\17
